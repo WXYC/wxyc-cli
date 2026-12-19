@@ -5,4 +5,6 @@
 # Local env
 *.token
 .env
+.env.*
+!.env.example
 .sprite
